@@ -234,3 +234,4 @@ chmod -x+ translate.sh
 chmod x+ translate.sh
 chmod --help
 chmod +x translate.sh
+./translate.sh kitty_ipsum_1.txt
