@@ -110,3 +110,4 @@ echo -e "\nNumber of times meow or meowzer appears:" >> kitty_info.txt
 grep 'meow[a-z]*' --color
 grep 'meow[a-z]*' --color kitty_ipsum_1.txt
 grep 'meow[a-z]*' -c kitty_ipsum_1.txt
+man grep
