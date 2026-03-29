@@ -83,3 +83,4 @@ cat kitty_ipsum_2.txt
 wc kitty_ipsum_1.txt
 man wc
 wc kitty_ipsum_1.txt -l
+wc kitty_ipsum_1.txt -w
