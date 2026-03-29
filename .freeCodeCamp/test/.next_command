@@ -74,3 +74,4 @@ chmod +x script.sh
 echo Gracie
 echo Gracie 2> stderr.txt
 echo Gracie
+echo Gracie
