@@ -67,3 +67,4 @@ cat name.txt
 cat < name.txt
 echo Gracie
 touch script.sh
+chmod +x script.sh
