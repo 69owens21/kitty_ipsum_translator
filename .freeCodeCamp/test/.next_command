@@ -63,3 +63,4 @@ echo Gracie
 echo $NAME
 cta
 cat
+cat name.txt
