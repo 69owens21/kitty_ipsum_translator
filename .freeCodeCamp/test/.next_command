@@ -75,3 +75,4 @@ echo Gracie
 echo Gracie 2> stderr.txt
 echo Gracie
 echo Gracie
+./script.sh < name.txt
