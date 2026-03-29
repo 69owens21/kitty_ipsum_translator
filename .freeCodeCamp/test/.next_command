@@ -64,3 +64,4 @@ echo $NAME
 cta
 cat
 cat name.txt
+cat < name.txt
