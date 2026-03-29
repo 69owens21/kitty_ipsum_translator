@@ -76,3 +76,4 @@ echo Gracie 2> stderr.txt
 echo Gracie
 echo Gracie
 ./script.sh < name.txt
+./script.sh < name.txt 2> stderr.txt
